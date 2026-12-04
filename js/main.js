@@ -18,16 +18,16 @@
   onScroll();
 
   // ---- Açık/Kapalı rozeti (Europe/Istanbul saatine göre) ----
-  // Saatler işletmenin Google kaydından; Pazar kapalı işletme teyitli.
+  // Saatler işletmeden teyitli (4 Ara 2026): Pzt–Cmt 11:30–21:00, Pazar kapalı.
   // Gün indeksleri: 0=Pazar ... 6=Cumartesi. [açılışDk, kapanışDk] ya da null.
   var SAATLER = [
     null,               // Pazar: kapalı
-    [9 * 60, 23 * 60],  // Pazartesi 09:00–23:00
-    [10 * 60, 23 * 60 + 30], // Salı 10:00–23:30
-    [9 * 60, 23 * 60 + 30],  // Çarşamba
-    [9 * 60, 23 * 60 + 30],  // Perşembe
-    [9 * 60, 23 * 60 + 30],  // Cuma
-    [9 * 60, 23 * 60 + 30]   // Cumartesi
+    [11 * 60 + 30, 21 * 60], // Pazartesi
+    [11 * 60 + 30, 21 * 60], // Salı
+    [11 * 60 + 30, 21 * 60], // Çarşamba
+    [11 * 60 + 30, 21 * 60], // Perşembe
+    [11 * 60 + 30, 21 * 60], // Cuma
+    [11 * 60 + 30, 21 * 60]  // Cumartesi
   ];
   var GUN_ADI = ["Pazar", "Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi"];
   // Saat metni + Türkçe ek ("23:00'e kadar", "23:30'a kadar", "09:00'da açılır")
