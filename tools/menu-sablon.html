@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Pilavcı Cengo — Menü</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600&family=Manrope:wght@400;600;800&display=block" rel="stylesheet">
+<style>
+  /* Menü görseli kaynağı: tools/menu-olustur.sh bu sayfadan menu.pdf ve menu.png üretir. */
+  @page { size: 210mm 297mm; margin: 0; }
+  :root {
+    --krem: #F6EFE2; --krem-koyu: #EEE3CE; --antrasit: #26201A; --kahve: #5F4F3B;
+    --kirmizi: #C0331B; --altin: #C1902F; --cizgi: rgba(38, 32, 26, 0.22);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 210mm; height: 297mm; }
+  body {
+    font-family: "Manrope", "Segoe UI", sans-serif; color: var(--antrasit); background: var(--krem);
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .sayfa { width: 210mm; height: 297mm; display: flex; flex-direction: column; overflow: hidden; }
+
+  header {
+    background: var(--antrasit); color: var(--krem); padding: 10mm 16mm 8mm;
+    display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 8mm; position: relative;
+  }
+  header::after {
+    content: ""; position: absolute; left: 0; right: 0; bottom: -3mm; height: 3mm;
+    background: repeating-linear-gradient(90deg, var(--kirmizi) 0 12mm, var(--altin) 12mm 24mm);
+  }
+  .marka { font-family: "Anton", sans-serif; text-transform: uppercase; line-height: .9; }
+  .marka .ust { display: block; font-size: 12mm; letter-spacing: .04em; color: var(--altin); margin-bottom: 1.5mm; }
+  .marka .alt { display: block; font-size: 24mm; color: #FFF7EC; letter-spacing: .02em; }
+  .slogan { font-family: "Caveat", cursive; font-size: 9.5mm; color: var(--kirmizi); filter: brightness(1.35); margin-top: 2mm; }
+  .foto {
+    width: 48mm; height: 48mm; border-radius: 50%; object-fit: cover; object-position: 50% 40%;
+    border: 2mm solid var(--krem); box-shadow: 0 0 0 1mm var(--altin); margin-bottom: -14mm; z-index: 1;
+  }
+
+  main { flex: 1; padding: 11mm 16mm 7mm; display: flex; flex-direction: column; gap: 5mm; }
+  h2 {
+    font-family: "Anton", sans-serif; font-weight: 400; text-transform: uppercase; font-size: 9.5mm;
+    letter-spacing: .03em; color: var(--kirmizi); display: flex; align-items: center; gap: 4mm; margin-bottom: 3mm;
+  }
+  h2::after { content: ""; flex: 1; height: .5mm; background: var(--cizgi); }
+  ul { list-style: none; }
+  li { display: flex; align-items: baseline; gap: 3mm; padding: 1.7mm 0; }
+  .ad { font-weight: 800; font-size: 5.2mm; }
+  .ad small { display: block; font-weight: 400; font-size: 3.6mm; color: var(--kahve); margin-top: .6mm; }
+  .etiket {
+    font-family: "Caveat", cursive; font-weight: 600; font-size: 5.4mm; color: var(--kirmizi);
+    margin-left: 2mm; white-space: nowrap;
+  }
+  .nokta { flex: 1; border-bottom: .6mm dotted var(--kahve); opacity: .55; transform: translateY(-1.4mm); }
+  .fiyat { font-family: "Anton", sans-serif; font-size: 7mm; white-space: nowrap; }
+  .fiyat span { font-family: "Manrope", sans-serif; font-weight: 800; font-size: 4.6mm; margin-left: .8mm; }
+  .icecek li { padding: 1.4mm 0; }
+  .icecek .ad { font-size: 4.9mm; font-weight: 600; }
+  .icecek .fiyat { font-size: 5.8mm; }
+  .iki { display: grid; grid-template-columns: 1fr 1fr; column-gap: 12mm; }
+
+  .not {
+    margin-top: auto; background: var(--krem-koyu); border-left: 1.6mm solid var(--kirmizi);
+    padding: 4mm 5mm; font-size: 4mm; line-height: 1.45;
+  }
+  .not strong { font-weight: 800; }
+
+  footer {
+    background: var(--antrasit); color: var(--krem); padding: 6mm 16mm;
+    display: grid; grid-template-columns: 1.15fr 1fr; gap: 8mm; font-size: 3.7mm; line-height: 1.5;
+  }
+  footer b { display: block; font-family: "Anton", sans-serif; font-weight: 400; text-transform: uppercase;
+             letter-spacing: .05em; color: var(--altin); font-size: 4.2mm; margin-bottom: 1mm; }
+  .tel { font-family: "Anton", sans-serif; font-size: 9mm; color: #FFF7EC; letter-spacing: .02em; line-height: 1.1; }
+  .saat { display: grid; grid-template-columns: auto 1fr; column-gap: 4mm; }
+  .site { color: var(--altin); font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="sayfa">
+  <header>
+    <div>
+      <h1 class="marka"><span class="ust">Pilavcı</span><span class="alt">Cengo</span></h1>
+      <p class="slogan">Lezzetin Adı!</p>
+    </div>
+    <img class="foto" src="../assets/images/tavuklu-pilav-800.jpg" alt="">
+  </header>
+
+  <main>
+    <section>
+      <h2>Pilavlar</h2>
+      <ul>
+        <li><span class="ad">Tavuklu Pilav<span class="etiket">en çok giden</span><small>Pirinç pilavı ve didiklenmiş tavuk</small></span><span class="nokta"></span><span class="fiyat">250<span>₺</span></span></li>
+        <li><span class="ad">Tavuklu Pilav (1,5 porsiyon)<small>Bir buçuk porsiyon tavuklu pilav</small></span><span class="nokta"></span><span class="fiyat">300<span>₺</span></span></li>
+        <li><span class="ad">Nohutlu Pilav<small>Pirinç pilavı, nohut</small></span><span class="nokta"></span><span class="fiyat">200<span>₺</span></span></li>
+        <li><span class="ad">Pilav Üstü Kuru Fasulye<small>Pirinç pilavı üzerine kuru fasulye</small></span><span class="nokta"></span><span class="fiyat">300<span>₺</span></span></li>
+        <li><span class="ad">Pilav Üstü Tavuk Sote<small>Pirinç pilavı üzerine tavuk sote</small></span><span class="nokta"></span><span class="fiyat">300<span>₺</span></span></li>
+      </ul>
+    </section>
+
+    <section class="icecek">
+      <h2>İçecekler</h2>
+      <ul class="iki">
+        <li><span class="ad">İçim Ayran (30 cl)</span><span class="nokta"></span><span class="fiyat">50<span>₺</span></span></li>
+        <li><span class="ad">Coca-Cola (20 cl)</span><span class="nokta"></span><span class="fiyat">80<span>₺</span></span></li>
+        <li><span class="ad">Acısız Şalgam</span><span class="nokta"></span><span class="fiyat">60<span>₺</span></span></li>
+        <li><span class="ad">Acılı Şalgam</span><span class="nokta"></span><span class="fiyat">60<span>₺</span></span></li>
+        <li><span class="ad">Sade Soda (20 cl)</span><span class="nokta"></span><span class="fiyat">30<span>₺</span></span></li>
+        <li><span class="ad">Su (50 cl)</span><span class="nokta"></span><span class="fiyat">30<span>₺</span></span></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <div>
+      <b>Sipariş</b>
+      <div class="tel">0531 957 53 40</div>
+      <div>Mescit Mah., Turgut Özal Cd. No: 27, Orhanlı — Tuzla / İstanbul</div>
+      <div class="site">Paket de var, gel-al da · pilavcicengo.github.io</div>
+    </div>
+    <div>
+      <b>Çalışma saatleri</b>
+      <div class="saat">
+        <span>Pazartesi</span><span>09:00 – 23:00</span>
+        <span>Salı</span><span>10:00 – 23:30</span>
+        <span>Çarşamba – Cumartesi</span><span>09:00 – 23:30</span>
+        <span>Pazar</span><span>Kapalı</span>
+      </div>
+    </div>
+  </footer>
+</div>
+</body>
+</html>
