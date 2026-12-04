@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Pilavcı Cengo — Logo</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@700&family=Manrope:wght@800&display=block" rel="stylesheet">
+<style>
+  html, body { margin: 0; background: transparent; }
+  svg { display: block; width: 1024px; height: 1024px; }
+  .anton { font-family: "Anton", sans-serif; }
+  .manrope { font-family: "Manrope", sans-serif; font-weight: 800; }
+  .caveat { font-family: "Caveat", cursive; font-weight: 700; }
+</style>
+</head>
+<body>
+<!-- Rozet logo (profil fotoğrafı): tools/logo/logo-olustur.sh bunu PNG'ye çevirir -->
+<svg viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <path id="ustYay" d="M 182 512 A 330 330 0 0 1 842 512"/>
+    <radialGradient id="zemin" cx="50%" cy="42%" r="60%">
+      <stop offset="0" stop-color="#3A332C"/>
+      <stop offset="1" stop-color="#211C17"/>
+    </radialGradient>
+    <clipPath id="ic"><circle cx="512" cy="512" r="470"/></clipPath>
+  </defs>
+
+  <!-- Zemin + çift halka -->
+  <circle cx="512" cy="512" r="508" fill="#C1902F"/>
+  <circle cx="512" cy="512" r="490" fill="#211C17"/>
+  <circle cx="512" cy="512" r="470" fill="url(#zemin)"/>
+  <circle cx="512" cy="512" r="452" fill="none" stroke="#C1902F" stroke-width="3" stroke-dasharray="2 14" stroke-linecap="round" opacity=".7"/>
+
+  <!-- Üst yay: PİLAVCI -->
+  <text class="anton" font-size="118" fill="#FFF7EC" letter-spacing="14" text-anchor="middle">
+    <textPath href="#ustYay" startOffset="50%">PİLAVCI</textPath>
+  </text>
+
+  <g clip-path="url(#ic)">
+    <!-- buhar -->
+    <g fill="none" stroke="#FFF7EC" stroke-width="9" stroke-linecap="round" opacity=".55">
+      <path d="M 640 490 q -16 -22 0 -44 q 16 -22 0 -44"/>
+      <path d="M 690 480 q -14 -20 0 -40 q 14 -20 0 -40"/>
+      <path d="M 735 496 q -12 -18 0 -36 q 12 -18 0 -36"/>
+    </g>
+
+    <!-- AŞÇI: gövde -->
+    <path d="M 300 760 q 0 -150 110 -168 h 84 q 110 18 110 168 z" fill="#FFF7EC"/>
+    <path d="M 452 592 l -24 168 h 48 z" fill="#E9DDC8"/>
+    <!-- kırmızı fular -->
+    <path d="M 404 588 q 48 40 96 0 l 8 22 q -56 52 -112 0 z" fill="#C0331B"/>
+    <path d="M 440 624 l -26 62 l 38 -20 l 4 40 l 18 -78 z" fill="#C0331B"/>
+    <!-- düğmeler -->
+    <circle cx="486" cy="690" r="9" fill="#C1902F"/>
+    <circle cx="486" cy="728" r="9" fill="#C1902F"/>
+
+    <!-- boyun + yüz -->
+    <rect x="424" y="540" width="56" height="56" rx="18" fill="#E8B48A"/>
+    <circle cx="452" cy="478" r="92" fill="#F2C49B"/>
+    <!-- kulaklar -->
+    <circle cx="362" cy="486" r="20" fill="#E8B48A"/>
+    <circle cx="542" cy="486" r="20" fill="#E8B48A"/>
+    <!-- saç favorisi -->
+    <path d="M 366 452 q 4 -40 40 -56 v 40 q -22 4 -28 24 z" fill="#3B2A1E"/>
+    <path d="M 538 452 q -4 -40 -40 -56 v 40 q 22 4 28 24 z" fill="#3B2A1E"/>
+    <!-- kaşlar -->
+    <path d="M 404 446 q 18 -14 38 -4" fill="none" stroke="#3B2A1E" stroke-width="9" stroke-linecap="round"/>
+    <path d="M 462 442 q 20 -10 38 4" fill="none" stroke="#3B2A1E" stroke-width="9" stroke-linecap="round"/>
+    <!-- gözler -->
+    <ellipse cx="422" cy="474" rx="10" ry="13" fill="#26201A"/>
+    <ellipse cx="482" cy="474" rx="10" ry="13" fill="#26201A"/>
+    <circle cx="425" cy="469" r="3.5" fill="#fff"/>
+    <circle cx="485" cy="469" r="3.5" fill="#fff"/>
+    <!-- yanaklar -->
+    <circle cx="398" cy="510" r="15" fill="#E58C6E" opacity=".55"/>
+    <circle cx="506" cy="510" r="15" fill="#E58C6E" opacity=".55"/>
+    <!-- bıyık + gülümseme -->
+    <path d="M 452 506 q -28 -12 -50 6 q 24 14 50 0 q 26 14 50 0 q -22 -18 -50 -6 z" fill="#3B2A1E"/>
+    <path d="M 424 528 q 28 26 56 0" fill="none" stroke="#9C3D22" stroke-width="8" stroke-linecap="round"/>
+
+    <!-- aşçı şapkası -->
+    <rect x="378" y="368" width="148" height="44" rx="10" fill="#EFE4D2"/>
+    <path d="M 384 372 q -66 -20 -46 -84 q 22 -56 84 -40 q 30 -50 86 -22 q 58 -24 84 32 q 40 52 -26 114 z" fill="#FFF7EC"/>
+    <path d="M 420 300 q 6 40 4 70 M 488 290 q 4 40 0 80" fill="none" stroke="#E2D4BC" stroke-width="7" stroke-linecap="round"/>
+
+    <!-- kol + tabak -->
+    <path d="M 560 650 q 70 -6 110 -40" fill="none" stroke="#FFF7EC" stroke-width="54" stroke-linecap="round"/>
+    <ellipse cx="660" cy="606" rx="150" ry="42" fill="#FFFFFF"/>
+    <ellipse cx="660" cy="600" rx="122" ry="30" fill="#EDE6DA"/>
+    <!-- pilav tepesi -->
+    <path d="M 552 600 q 28 -92 108 -96 q 80 4 108 96 q -108 22 -216 0 z" fill="#FBF3DF"/>
+    <g fill="#E6D7B4">
+      <ellipse cx="600" cy="572" rx="7" ry="3.5" transform="rotate(-20 600 572)"/>
+      <ellipse cx="640" cy="540" rx="7" ry="3.5" transform="rotate(15 640 540)"/>
+      <ellipse cx="700" cy="556" rx="7" ry="3.5" transform="rotate(-10 700 556)"/>
+      <ellipse cx="728" cy="584" rx="7" ry="3.5" transform="rotate(25 728 584)"/>
+      <ellipse cx="620" cy="590" rx="7" ry="3.5" transform="rotate(5 620 590)"/>
+    </g>
+    <!-- didiklenmiş tavuk -->
+    <g fill="none" stroke="#D99A55" stroke-width="9" stroke-linecap="round">
+      <path d="M 610 548 q 30 -20 56 -6"/>
+      <path d="M 640 528 q 26 -10 50 6"/>
+      <path d="M 676 548 q 20 6 38 26"/>
+      <path d="M 596 572 q 22 -8 44 0"/>
+      <path d="M 654 566 q 22 -12 44 0"/>
+    </g>
+    <!-- el -->
+    <circle cx="560" cy="624" r="30" fill="#F2C49B"/>
+
+    <!-- ayran bardağı -->
+    <g transform="translate(250 560)">
+      <path d="M -50 -80 h 100 l -12 150 h -76 z" fill="#FFF7EC"/>
+      <path d="M -46 -50 h 92 l -4 30 h -84 z" fill="#2F6FB3"/>
+      <text class="manrope" x="0" y="-28" font-size="20" fill="#FFF7EC" text-anchor="middle" letter-spacing="1">AYRAN</text>
+      <ellipse cx="0" cy="-80" rx="50" ry="10" fill="#FFFFFF"/>
+      <path d="M 12 -80 l 20 -70" stroke="#C0331B" stroke-width="10" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- CENGO şeridi -->
+  <path d="M 120 770 h 110 v 104 h -110 l 30 -52 z" fill="#8E2412"/>
+  <path d="M 904 770 h -110 v 104 h 110 l -30 -52 z" fill="#8E2412"/>
+  <path d="M 190 848 l 40 26 v -26 z M 834 848 l -40 26 v -26 z" fill="#5E170B"/>
+  <rect x="190" y="744" width="644" height="104" fill="#C0331B"/>
+  <rect x="190" y="744" width="644" height="8" fill="#D8492E"/>
+  <text class="anton" x="512" y="830" font-size="112" fill="#FFF7EC" text-anchor="middle" letter-spacing="16">CENGO</text>
+
+  <!-- alt yazı -->
+  <text class="manrope" x="512" y="904" font-size="30" fill="#C1902F" text-anchor="middle" letter-spacing="6">TAVUKLU PİLAV · AYRAN</text>
+  <text class="caveat" x="512" y="958" font-size="44" fill="#FFF7EC" text-anchor="middle" opacity=".9">Lezzetin Adı!</text>
+</svg>
+</body>
+</html>
